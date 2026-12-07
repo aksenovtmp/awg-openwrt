@@ -16,7 +16,7 @@ jobs:
             pkgarch: mipsel_24kc
             target: ramips
             subtarget: mt76x8
-            vermagic: "83277e73d11a8435301cf48afe8779ec"
+            vermagic: "83277e73d11a8435301cf48afe8779ec-r1"
 
     steps:
       - uses: actions/checkout@v4
