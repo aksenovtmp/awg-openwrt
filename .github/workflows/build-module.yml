@@ -17,6 +17,16 @@ jobs:
             target: ramips
             subtarget: mt76x8
             vermagic: "83277e73d11a8435301cf48afe8779ec-r1"
+          - tag: "24.10.5"
+            pkgarch: mipsel_24kc
+            target: ramips
+            subtarget: mt76x8
+            vermagic: "83277e73d11a8435301cf48afe8779ec-r1"
+          - tag: "24.10.5"
+            pkgarch: mipsel_24kc
+            target: ramips
+            subtarget: mt76x8
+            vermagic: "83277e73d11a8435301cf48afe8779ec-r1"
 
     steps:
       - uses: actions/checkout@v4
@@ -114,4 +124,3 @@ jobs:
         uses: softprops/action-gh-release@v1
         with:
           files: awgrelease/*.ipk
-
